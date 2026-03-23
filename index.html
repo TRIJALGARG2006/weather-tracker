@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global Weather Portal</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <header>
+        <h1 class="main-title">Weather Tracker</h1>
+      </header>
+
+      <div class="layout-grid">
+        <section class="input-sidebar">
+          <h3>Location Query</h3>
+          <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter City Name..." />
+            <button id="searchBtn">Request Data</button>
+          </div>
+          <h3>History Logs</h3>
+          <div id="logHistory" class="history-area"></div>
+        </section>
+
+        <section class="data-display">
+          <h3>Current Statistics</h3>
+          <div class="data-rows">
+            <div class="row"><span>City:</span><span id="out-city">---</span></div>
+            <div class="row"><span>Temp:</span><span id="out-temp">--°C</span></div>
+            <div class="row"><span>Status:</span><span id="out-cond">---</span></div>
+            <div class="row"><span>Humidity:</span><span id="out-hum">--%</span></div>
+            <div class="row"><span>Wind:</span><span id="out-wind">--m/s</span></div>
+          </div>
+        </section>
+
+        <footer class="system-logs">
+          <div id="terminal">
+            <div class="entry">event loop console</div>
+          </div>
+        </footer>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
