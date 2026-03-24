@@ -17,7 +17,6 @@ async function processWeatherData(locationName) {
   consoleBox.innerHTML = "";
   addLog("STARTING DATA FETCH", "sync");
 
-  // Event Loop Demo for Lab Requirements
   setTimeout(() => addLog("MACRO: Timer Finished", "macro"), 0);
   Promise.resolve().then(() => addLog("MICRO: Promise Resolved", "micro"));
 
@@ -25,7 +24,8 @@ async function processWeatherData(locationName) {
     addLog(`CONTACTING SERVER: ${target}`, "async");
     let result;
 
-    // Custom Overrides
+   // custom type shi 
+    
     const cleanTarget = target.toLowerCase();
     if (cleanTarget === 'iran') {
       result = { name: "Iran", sys: { country: "IR" }, main: { temp: 100, humidity: 10 }, weather: [{ description: "Boiling" }], wind: { speed: 8 } };
