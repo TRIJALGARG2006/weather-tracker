@@ -30,7 +30,7 @@ async function processWeatherData(locationName) {
     if (cleanTarget === 'iran') {
       result = { name: "Iran", sys: { country: "IR" }, main: { temp: 100, humidity: 10 }, weather: [{ description: "Boiling" }], wind: { speed: 8 } };
     } else if (cleanTarget === 'trijal') {
-      result = { name: "Trijal", sys: { country: "IN" }, main: { temp: 0, humidity: 80 }, weather: [{ description: "Freezing" }], wind: { speed: 0 } };
+      result = { name: "Trijal", sys: { country: "IN" }, main: { temp: 0, humidity: 80 }, weather: [{ description: "Cold" }], wind: { speed: 0 } };
     } else {
       const url = `https://api.openweathermap.org/data/2.5/weather?q=${encodeURIComponent(target)}&units=metric&appid=${API_KEY}`;
       const response = await fetch(url);
